@@ -1,0 +1,10 @@
+Package: auto-timer-app
+Version: 1.0
+Section: web
+Priority: optional
+Architecture: all
+Depends: xdg-utils
+Maintainer: Tu Nombre <jmsoler7@gmail.com>
+Description: Aplicación que abre Google en el navegador
+ Aplicación simple para abrir www.google.com al ejecutarse.
+
